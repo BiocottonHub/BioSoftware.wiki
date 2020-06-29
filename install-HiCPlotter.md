@@ -1,7 +1,4 @@
 
-
-## HiCPlotter安装
-
 ### Usage：
 
 ```bash
