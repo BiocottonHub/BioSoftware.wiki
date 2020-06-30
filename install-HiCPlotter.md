@@ -66,7 +66,7 @@ python2 HiCPlotter.py -f data/HiC/Human/hES-nij.chr21.2 -n hES -chr chr21 -r 400
 
 ##HiCPlotter.py脚本中添加包搜索路径
 import os,sys
-sys.path.append("/public/home/zpliu/.local/lib/python2.7/site-packages")
+sys.path.insert(0,"/public/home/zpliu/.local/lib/python2.7/site-packages")
 import platform
 ```
 
