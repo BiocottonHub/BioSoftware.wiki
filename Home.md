@@ -9,5 +9,9 @@ We collected some commonly used biological softwares, and made a simple descript
 + ### Hi-C
   
   + [HiCPlotter](https://github.com/BiocottonHub/BioSoftware/wiki/install-HiCPlotter)
+  + [juicer]()
+    + [install](https://github.com/BiocottonHub/BioSoftware/wiki/install-juicer)
+    + [juicer-tools](https://github.com/BiocottonHub/BioSoftware/wiki/juicer-tools)
+    + [LSF-juicer](https://github.com/BiocottonHub/BioSoftware/wiki/juice-tools_LSF-)
 
 
