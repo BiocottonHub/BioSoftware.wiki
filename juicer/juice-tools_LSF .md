@@ -36,20 +36,21 @@ export LD_LIBRARY_PATH=${cuda}"lib:"${LD_LIBRARY_PATH}
 + 单分辨率运行
 
 ```bash
-bsub -q gpu -J juicer -n 10 -e juicer.err -o juicer.out -R span[hosts=1]  "java -jar scripts/juicer_tools.jar  hiccups -m 512 -r 10000 -f 0.1 -p 2  -i 5 -d 20000 -c 1  -k KR --threads 10 --ignore-sparsity  test/aligned/inter_30.hic ./chrosomeLoop"
+bsub -q gpu -J juicer -gpu num=1 -n 10 -e juicer.err -o juicer.out -R span[hosts=1]  "java -jar scripts/juicer_tools.jar  hiccups -m 512 -r 10000 -f 0.1 -p 2  -i 5 -d 20000 -c 1  -k KR --threads 10 --ignore-sparsity  test/aligned/inter_30.hic ./chrosomeLoop"
 ```
 
 
 + 多分辨率运行
 
 ```bash
-bsub -q gpu -J juicer -n 10 -e juicer.err -o juicer.out -R span[hosts=1]  "java -jar scripts/juicer_tools.jar hiccups -m 512 -r 5000,10000 -f 0.1,0.1 -p 4,2 -i 7,5 -d 20000,20000 -c 1 -k KR --threads 10 --ignore-sparsity test/aligned/inter_30.hic ./chrosomeLoop"
+bsub -q gpu -J juicer -gpu num=1 -n 10 -e juicer.err -o juicer.out -R span[hosts=1]  "java -jar scripts/juicer_tools.jar hiccups -m 512 -r 5000,10000 -f 0.1,0.1 -p 4,2 -i 7,5 -d 20000,20000 -c 1 -k KR --threads 10 --ignore-sparsity test/aligned/inter_30.hic ./chrosomeLoop"
 ```
 
 ##### 1.1.3 输出结果
 在单个分辨率下的计算时，在输出目录中仅仅只包含单个文件
 `fdr_thresholds_10000`
 多分辨率情况下输出结果
+
 ```bash
 .
 ├── fdr_thresholds_10000
